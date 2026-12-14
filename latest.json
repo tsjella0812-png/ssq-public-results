@@ -1,0 +1,35 @@
+{
+    "schema_version": 1,
+    "game": "ssq",
+    "issue": "2026143",
+    "draw_date": "2026-12-13",
+    "red_numbers": [
+        "07",
+        "15",
+        "17",
+        "21",
+        "27",
+        "30"
+    ],
+    "blue_number": "14",
+    "verification_status": "passed",
+    "verified_at": "2026-12-14T17:17:05+00:00",
+    "verification_scope": {
+        "type": "latest_15_issues",
+        "checked_count": 15,
+        "passed_count": 15,
+        "failed_count": 0
+    },
+    "sources": {
+        "hebei": "https://www.hebfucai.cn/kjgg/ssq/880782943735877.html",
+        "guangxi": "https://www.gxcaipiao.com.cn/notice/detail/ssq/2026143.html"
+    },
+    "prizes": {
+        "一等奖": "8309356.00",
+        "二等奖": "206834.00",
+        "三等奖": "3000.00",
+        "四等奖": "200.00",
+        "五等奖": "10.00",
+        "六等奖": "5.00"
+    }
+}
